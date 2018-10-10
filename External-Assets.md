@@ -2,11 +2,11 @@ In Unity an asset is considered any type of file (audio, sprite, tool, prefab…
 used inside the game engine and are stored under the “Assets” folder of the project. In
 this section those assets that haven’t be developed by the student are described.
 
-# 4.1. Tools
+# Tools
 The following tools were downloaded from the Unity Asset Store and they are a piece
 of software that work inside the Unity engine to add some functionalities or features.
 
-## 4.1.1. ProBuilder
+## ProBuilder
 ![Probuilder Logo](http://www.procore3d.com/protools_web/wp-content/uploads/2017/01/ProBuilder_Logo_Flat_Shadow_128.png)
 
 ProBuilder is a hybrid set of 3D modelling and level design tools for Unity. It offers in-editor modelling tools so you can easily build game objects or design a level. Thanks to its easy and intuitive way to model it becomes on the ideal tool for users with low experience modelling. It started as a paid asset on the Unity Asset Store but the studio that created this asset was later acquired by Unity, letting it for free to anyone.
