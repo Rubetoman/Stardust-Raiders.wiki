@@ -1,0 +1,5 @@
+Welcome to the Stardust-Raiders wiki!
+
+The following wiki based on the the Bachelor End Project Report (Memoria del Proyecto de Fin de Grado), for the bachelor degree in Informatics Engineering on the Computer Science specialization. The bachelor corresponds to the Faculty of Computer Engineering at the UPV- EHU university of Donostia-San Sebastián. The project was developed on Rome, Italy and evaluated by Università degli Studi di Roma "La Sapienza" while the student was doing an Erasmus+ mobility.
+
+The project consists on the development of a videogame prototype from scratch (using a third-party game engine), documenting the development process and set the resulting software public online. The student will take care of all the aspects needed to develop the game prototype: programming, designing, modelling...
